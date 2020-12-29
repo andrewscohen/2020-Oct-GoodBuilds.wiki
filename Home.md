@@ -1,0 +1,1 @@
+This is a group project done by Andrew Cohen, Michael DiGiovanni, Amber Horn, and Olga Thompson for the App Academy full stack online course. It is replicating the site GoodReads.
