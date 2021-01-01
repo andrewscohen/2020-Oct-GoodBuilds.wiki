@@ -218,53 +218,6 @@ As a **logged-in user**, I want to **see all the furniture types as a grid on th
 ### Questions
 - 
 ### Acceptance Criteria
-## Create a Chirp
-
-As a **logged-in user**, I want to **create a chirp via a form at the top of the
-homepage**, so that I can **tell others my current thoughts**.
-
-...Questions and Acceptance Criteria
-
-## Edit a 
-
-As a **logged-in user**, I want to **be able to edit my own chirp that I created
-and show others that I edited it**, so that I can **better convey my thoughts
-and let others know that my thoughts may have changed**.
-
-As a **logged-in user**, I want to **see if chirps that other users made have
-been edited**, so that I can **see if there was a difference in their original
-chirp**.
-
-...Questions and Acceptance Criteria
-
-## Delete a Chirp
-
-As a **logged-in user**, I want to **be able to delete my own chirp**, so that I
-can **retract my thoughts from the rest of the users so none of the users in
-Bluebird can see it anymore, including myself**.
-
-...Questions and Acceptance Criteria
-
-## Like a Chirp
-
-As a **logged-in user**, I want to **be able to like a chirp**, so that I
-can **convey my appreciation for a chirp to all other users**.
-
-...Questions and Acceptance Criteria
-
-## Unlike a Chirp
-
-As a **logged-in user**, I want to **be able to unlike a chirp**, so that I
-can **retract my appreciation for a chirp to all the other users**.
-
-...Questions and Acceptance Criteria
-
-## See number of likes for a Chirp
-
-As a **logged-in user**, I want to **be able to see the number of likes for a
-single chirp**, so that I can **see how many other users liked this chirp**.
-
-...Questions and Acceptance Criteria
 
 ## User Profile Page
 
