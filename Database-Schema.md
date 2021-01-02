@@ -1,4 +1,5 @@
-***** THIS NEEDS TO BE EDITED **** 
+![copy_of_goodbuilds_new](https://user-images.githubusercontent.com/66930118/103468042-43b40f00-4d23-11eb-99a6-244f10a8fa46.png)
+
 Will put a picture of our database schema here
 
 Schema for PostgresQL using Sequelize ORM
@@ -10,6 +11,8 @@ Schema for PostgresQL using Sequelize ORM
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
+| `firstName`       | string    | not null, indexed, unique |
+| `lastName`        | string    | not null, indexed, unique |
 | `hashedPassword`  | string    | not null                  |
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
