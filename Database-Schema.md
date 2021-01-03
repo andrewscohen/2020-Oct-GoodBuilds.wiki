@@ -77,3 +77,6 @@ Schema for PostgresQL using Sequelize ORM
 
 - Sequelize `belongsTo` `work_shops` association
 - Sequelize `belongsTo` `reviews` association
+
+//Possible addition?
+- table for furniture types in use of (dropdowns)
