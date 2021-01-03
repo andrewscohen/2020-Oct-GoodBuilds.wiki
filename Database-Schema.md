@@ -9,10 +9,10 @@ Schema for PostgresQL using Sequelize ORM
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
-| `email`           | string    | not null, indexed, unique |
-| `firstName`       | string    | not null, indexed, unique |
-| `lastName`        | string    | not null, indexed, unique |
+| `username`        | string    | not null, unique          |
+| `email`           | string    | not null,  unique         |
+| `firstName`       | string    | not null                  |
+| `lastName`        | string    | not null                  |
 | `hashedPassword`  | string    | not null                  |
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
