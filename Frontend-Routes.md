@@ -1,6 +1,3 @@
-***** THIS NEEDS TO BE EDITED **** 
-Will document our frontend routes here
-
 User-facing routes
 
 ## `/login`
@@ -21,31 +18,40 @@ Sign Up page
 
 ## `/home`
 
+Navigation bar (Home link, my workshop link, furniture drop down, search bar, log in state button), list of furniture types with images.
+
+### Routes Used
+
+- [`GET /furnituretype/:id`](./API-Documentation#retrieve-all-chirps)
+
+## `/projects`
+
+Navigation bar, details for specified furniture, review edit form, review
+delete button, review rating button
+
+### Routes Used
+
+- [`GET /projects`](./API-Documentation#retrieve-a-single-chirp)
+
+## `/projects/:id`
+
+- [`GET /projects/:id`](./API-Documentation#retrieve-a-single-chirp)
+
 Authentication required to access
 
-Navigation bar, list of chirps, chirp creation form, chirp edit form, chirp
-delete button, chirp like/unlike button
+- [`POST /projects/:id/review`](./API-Documentation#retrieve-a-single-chirp)
+- [`DELETE /projects/:id/review`](./API-Documentation#retrieve-a-single-chirp)
+- [`PUT /projects/:id/review`](./API-Documentation#retrieve-a-single-chirp)
+- [`POST /projects/:id/rating`](./API-Documentation#retrieve-a-single-chirp)
+- [`DELETE /projects/:id/rating`](./API-Documentation#retrieve-a-single-chirp)
+- [`PUT /projects/:id/rating`](./API-Documentation#retrieve-a-single-chirp)
 
-### API Routes Used
 
-- [`GET /api/chirps`](./API-Documentation#retrieve-all-chirps)
-- [`POST /api/chirps`](./API-Documentation#create-a-chirp)
-- [`POST /api/chirps/:id/likes`](./API-Documentation#like-a-chirp)
-- [`DELETE /api/chirps/:id/likes`](./API-Documentation#unlike-a-chirp)
-- [`PUT /api/chirps/:id`](./API-Documentation#edit-a-chirp)
-- [`DELETE /api/chirps/:id`](./API-Documentation#delete-a-chirp)
-
-## `/chirps/:id`
+## `/workshop`
 
 Authentication required to access
 
-Navigation bar, details for specified chirp, chirp edit form, chirp
-delete button, chirp like/unlike button
-
-### API Routes Used
-
-- [`GET /api/chirps`](./API-Documentation#retrieve-a-single-chirp)
-- [`POST /api/chirps/:id/likes`](./API-Documentation#like-a-chirp)
-- [`DELETE /api/chirps/:id/likes`](./API-Documentation#unlike-a-chirp)
-- [`PUT /api/chirps/:id`](./API-Documentation#edit-a-chirp)
-- [`DELETE /api/chirps/:id`](./API-Documentation#delete-a-chirp)
+- [`GET /workshop/:id`](./API-Documentation#retrieve-a-single-chirp)
+- [`GET /projects/rating/:id`](./API-Documentation#retrieve-a-single-chirp)
+- [`GET /projects/review/:id`](./API-Documentation#retrieve-a-single-chirp)
+- [`GET /projects/status/:id`](./API-Documentation#retrieve-a-single-chirp)
