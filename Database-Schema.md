@@ -17,46 +17,63 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
 
-- unique index on `username`
-- unique index on `email`
-- Sequelize `hasMany` `Chirps` association
-- Sequelize `hasMany` `Likes` association
-- Sequelize `belongsToMany` `Chirps` through `Likes` as `LikedChirps` association
+- Sequelize `hasOne` `work_shops` association
+- Sequelize `hasMany` `reviews` association
+
+
   
-## `Chirps`
+## `work_shops`
 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
-| `authorId`           | integer   | not null, indexed, foreign key |
+| `buildStatus`        | string    | not null                       |
+| `projectDeadline`    | integer   | not null,  foreign key |
+| `user_id`            | integer   | not null,  foreign key |
+| `project_id     `    | integer   | not null,  foreign key |
+| `review_id`          | integer   | not null,  foreign key         |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
-- `authorId` references `Users` table
-- index on `authorId`
+- `user_id` references `Users` table
+- `project_id` references `Projects` table
+- `review_id` references `Reviews` table
 - Sequelize `belongsTo` `Users` association
-- Sequelize `hasMany` `Likes` association
-- Sequelize `belongsToMany` `Users` through `Likes` as `LikedUsers` association
+- Sequelize `hasMany` `Projects` association
   
-## `Likes`
+## `reviews`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
-| `userId`          | integer   | not null, indexed, foreign key |
-| `chirpId`         | integer   | not null, indexed, foreign key |
+| `difficultyLevel` | integer   | not null,  foreign key         |
+| `content`         | string    | not null                       |
+| `rating`          | integer   | not null                       |
+| `completionTime`  | datetime  | not null                       |
+| `user_id`         | integer   | not null,  foreign key         |
+| `project_id`      | integer   | not null,  foreign key         |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
-- `userId` references `Users` table
-- `chirpId` references `Chirps` table
-- unique index on `[chirpId, userId]`
+- `user_id` references `Users` table
+- `project_id` references `Projects` table
 - Sequelize `belongsTo` `Users` association
-- Sequelize `belongsTo` `Chirps` association
+- Sequelize `belongsTo` `Work_shops` association
+- Sequelize `hasOne` `Projects` association
 
-> unique index on `[chirpId, userId]` will only not allow a chirp to be liked by
-the same user more than once.
+## `projects`
 
-> We don't need a separate index for `chirpId` or `userId` because the index
-on `[chirpId, userId]` adds it for us.
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `name`            | string    | not null                       |
+| `brand`           | string    | not null                       |
+| `furniture_type`  | string    | not null                       |
+| `serialNumber`    | integer   | not null                       |
+| `description`     | text      | not null                       |
+| `createdAt`       | datetime  | not null                       |
+| `updatedAt`       | datetime  | not null                       |
+
+
+- Sequelize `belongsTo` `work_shops` association
+- Sequelize `belongsTo` `reviews` association
