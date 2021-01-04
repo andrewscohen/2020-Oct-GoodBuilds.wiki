@@ -1,4 +1,4 @@
-![copy_of_goodbuilds_new](https://user-images.githubusercontent.com/66930118/103468042-43b40f00-4d23-11eb-99a6-244f10a8fa46.png)
+![GoodBuildsRevisionJan4](https://user-images.githubusercontent.com/66930118/103569478-58181900-4e95-11eb-9adb-eb0c245db447.png)
 
 Will put a picture of our database schema here
 
@@ -22,7 +22,7 @@ Schema for PostgresQL using Sequelize ORM
 
 
   
-## `work_shops`
+## `UserProjects`
 
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
