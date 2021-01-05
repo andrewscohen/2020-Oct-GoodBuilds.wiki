@@ -1,7 +1,5 @@
 ![GoodBuildsRevisionJan4](https://user-images.githubusercontent.com/66930118/103569478-58181900-4e95-11eb-9adb-eb0c245db447.png)
 
-Will put a picture of our database schema here
-
 Schema for PostgresQL using Sequelize ORM
 
 ## `Users`
@@ -17,8 +15,8 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
 
-- Sequelize `hasOne` `work_shops` association
-- Sequelize `hasMany` `reviews` association
+- Sequelize `hasOne` `UserProjects` association
+- Sequelize `hasMany` `Reviews` association
 
 
   
@@ -31,17 +29,15 @@ Schema for PostgresQL using Sequelize ORM
 | `projectDeadline`    | integer   | not null,  foreign key |
 | `user_id`            | integer   | not null,  foreign key |
 | `project_id     `    | integer   | not null,  foreign key |
-| `review_id`          | integer   | not null,  foreign key         |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
 - `user_id` references `Users` table
 - `project_id` references `Projects` table
-- `review_id` references `Reviews` table
 - Sequelize `belongsTo` `Users` association
 - Sequelize `hasMany` `Projects` association
   
-## `reviews`
+## `Reviews`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -49,7 +45,7 @@ Schema for PostgresQL using Sequelize ORM
 | `difficultyLevel` | integer   | not null,  foreign key         |
 | `content`         | string    | not null                       |
 | `rating`          | integer   | not null                       |
-| `completionTime`  | datetime  | not null                       |
+| `completionTime`  | string    | not null                       |
 | `user_id`         | integer   | not null,  foreign key         |
 | `project_id`      | integer   | not null,  foreign key         |
 | `createdAt`       | datetime  | not null                       |
@@ -58,10 +54,10 @@ Schema for PostgresQL using Sequelize ORM
 - `user_id` references `Users` table
 - `project_id` references `Projects` table
 - Sequelize `belongsTo` `Users` association
-- Sequelize `belongsTo` `Work_shops` association
+- Sequelize `belongsTo` `UserProjects` association
 - Sequelize `hasOne` `Projects` association
 
-## `projects`
+## `Projects`
 
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
@@ -75,8 +71,8 @@ Schema for PostgresQL using Sequelize ORM
 | `updatedAt`       | datetime  | not null                       |
 
 
-- Sequelize `belongsTo` `work_shops` association
-- Sequelize `belongsTo` `reviews` association
+- Sequelize `belongsTo` `UserProjects` association
+- Sequelize `belongsTo` `Reviews` association
 
 //Possible addition?
 - table for furniture types in use of (dropdowns)
